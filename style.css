@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #8ab3f0;
+    display: flex;
+    justify-content: center;
+    padding-top: 51px;
+    transition: 0.3s;
+}
+
+body.dark {
+    background: #681e1e;
+    color: rgb(194, 68, 68);
+}
+
+.container {
+    background: rgb(202, 134, 134);
+    padding: 30px;
+    width: 380px;
+    border-radius: 55px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+body.dark .container {
+    background: #c70909;
+}
+
+h1 {
+    text-align: center;
+}
+
+#toggleTheme {
+    float: right;
+    margin-bottom: 10px;
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 8px 12px;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body.dark li {
+    background: #555;
+    color: white;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li .btns {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn, .delete-btn, .complete-btn {
+    cursor: pointer;
+    font-size: 18px;
+}
